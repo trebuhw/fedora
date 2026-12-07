@@ -55,9 +55,9 @@ LIST_ONLY=false
 CLI_MODULES=()
 for arg in "$@"; do
   case "$arg" in
-    --dry-run) DRY_RUN=true ;;
-    --list) LIST_ONLY=true ;;
-    *) CLI_MODULES+=("$arg") ;;
+  --dry-run) DRY_RUN=true ;;
+  --list) LIST_ONLY=true ;;
+  *) CLI_MODULES+=("$arg") ;;
   esac
 done
 
@@ -83,6 +83,7 @@ MODULES=(
   theme
   install-suckless
   cargo-apps
+  flatpak.sh
   # virt-manager
   # nvidia
 )
