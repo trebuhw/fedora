@@ -17,6 +17,7 @@ sudo dnf install -y \
   file-roller \
   fish \
   ghostty \
+  gnome-keyring-pam \
   google-chrome-stable \
   gparted \
   gthumb \

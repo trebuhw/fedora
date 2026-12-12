@@ -83,7 +83,7 @@ MODULES=(
   theme
   install-suckless
   cargo-apps
-  flatpak.sh
+  # flatpak.sh
   # virt-manager
   # nvidia
 )
